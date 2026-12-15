@@ -1,6 +1,6 @@
 <!-- netsentinel-update: lang=en -->
 
-# NetSentinel 1.2612.1522
+# NetSentinel 1.2612.1601
 
 ## What's new
 
@@ -17,7 +17,7 @@
 
 <!-- netsentinel-update: lang=ja -->
 
-# NetSentinel 1.2612.1522
+# NetSentinel 1.2612.1601
 
 ## 新しくなったところ
 
