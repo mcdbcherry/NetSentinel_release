@@ -1,6 +1,6 @@
 <!-- netsentinel-update: lang=en -->
 
-# NetSentinel 1.2612.1515
+# NetSentinel 1.2612.1522
 
 ## What's new
 
@@ -13,13 +13,11 @@
 - On Windows the update is started on the PC that runs NetSentinel (open the web UI on that PC). Windows asks for an administrator confirmation once; NetSentinel is then closed, replaced and started again.
 - The installer now closes a running NetSentinel by itself.
 
-## Note
 
-- The update from the web UI works from this version on. Install this version once with the install package (on Windows, with the installer).
 
 <!-- netsentinel-update: lang=ja -->
 
-# NetSentinel 1.2612.1515
+# NetSentinel 1.2612.1522
 
 ## 新しくなったところ
 
@@ -32,6 +30,4 @@
 - Windows では、NetSentinel を動かしている PC の上で更新を始めます（その PC で Web 画面を開きます）。Windows の管理者の確認が 1 回出て、NetSentinel を終了し、入れ替えて、起動し直します。
 - インストーラーが、動いている NetSentinel を自分で終了させるようになりました。
 
-## ご注意
 
-- Web 画面からの更新は、この版から使えます。この版は、導入パッケージ（Windows はインストーラー）で 1 回入れてください。
