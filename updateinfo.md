@@ -1,9 +1,10 @@
 <!-- netsentinel-update: lang=en -->
 
-# NetSentinel 1.2612.1722
+# NetSentinel 1.2612.1800
 
 ## What's new
 
+- **Information protection.** Before anything is sent to an external AI, the IP addresses and host names of internal devices, login names, mail addresses, passwords and similar values are replaced with placeholder names, and the original names are restored in the answer on your screen. It applies to both AI diagnosis and AI situation analysis, and is enabled by default. An administrator can choose what to protect and register words such as company names in Settings (Information protection). It is not encryption, and some information may not be recognized and may be sent as it is. The diagnosis may change slightly.
 - **AI situation analysis.** "AI situation analysis" below "Alerts" sends a summary of the monitoring records of the last 24 hours or 7 days to an external AI (Gemini, OpenAI or Anthropic; your own API key is needed). It tells you the current situation, what to do now, and what was found with countermeasures. You can check what is sent beforehand, and nothing is sent until you click "Analyze".
 - **Your public address is hidden from the AI.** AI diagnosis and AI situation analysis now hide your line's public address and host name that appear in attack records before sending.
 - **Progress of AI training.** While no AI model has been created yet, the AI page shows how much normal traffic has been collected, how much the first training needs, and the main reasons why some records are not used for training.
@@ -21,10 +22,11 @@
 
 <!-- netsentinel-update: lang=ja -->
 
-# NetSentinel 1.2612.1722
+# NetSentinel 1.2612.1800
 
 ## 新しくなったところ
 
+- **情報保護サービスを追加しました。** 外部の AI へ送る前に、組織内の機器の IP アドレスとホスト名、ログイン名、メールアドレス、パスワード等の値を仮の名前に置き換え、届いた回答では元の名前に戻して表示します。AI 診断と AI 状況分析の両方に効き、初期設定は有効です。管理者は「設定」の「情報保護サービス」で、保護する情報を選び、会社名などの語を登録できます。暗号化ではありません。また、保護する情報を見つけられずに、そのまま送ることがあります。診断が少し変わることがあります。
 - **AI 状況分析を追加しました。** 「異常アラート」の下の「AI 状況分析」で、直近 24 時間または 7 日の監視の記録のまとめを外部の AI（Gemini・OpenAI・Anthropic。ご自分の API キーが必要です）に分析させ、今の状況、すぐにすること、見つかったことと対策を示させます。送る内容は先に画面で確かめられ、「分析する」を押すまで何も送りません。
 - **回線の外部アドレスを AI に送らないようにしました。** AI 診断と AI 状況分析では、攻撃の記録に入る、お使いの回線の外部アドレスとホスト名を伏せてから送ります。
 - **AI の学習の進み具合を表示します。** AI のモデルがまだ無い間、AI 異常検知の画面に、貯まった普段の通信の量、最初の学習に必要な量、学習に使わない記録の主な理由を表示します。
