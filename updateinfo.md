@@ -1,9 +1,11 @@
 <!-- netsentinel-update: lang=en -->
 
-# NetSentinel 1.2612.1618
+# NetSentinel 1.2612.1715
 
 ## What's new
 
+- **Progress of AI training.** While no AI model has been created yet, the AI page shows how much normal traffic has been collected, how much the first training needs, and the main reasons why some records are not used for training.
+- **Faster processing of large transfers.** Monitoring now needs less processing time when large amounts of data are transferred.
 - **Built-in user manual.** Choose "Manual" in the menu at the upper right to read the user manual in your browser, in the same language as the web UI. Neither an Internet connection nor signing in is needed.
 - **Check for updates at any time.** The release notes now have a "Check for updates" button for administrators, and show when the last check was made.
 - **Update notice.** NetSentinel now checks once a day whether a newer version has been published and shows "Update available" to signed-in users. Administrators can read these release notes from the menu (Release notes) and choose "Do not show again". The check can be turned off in Settings (Update check).
@@ -17,10 +19,12 @@
 
 <!-- netsentinel-update: lang=ja -->
 
-# NetSentinel 1.2612.1618
+# NetSentinel 1.2612.1715
 
 ## 新しくなったところ
 
+- **AI の学習の進み具合を表示します。** AI のモデルがまだ無い間、AI 異常検知の画面に、貯まった普段の通信の量、最初の学習に必要な量、学習に使わない記録の主な理由を表示します。
+- **大量の転送のときの処理を速くしました。** 大量のデータが転送されているときの、監視の処理にかかる時間を短くしました。
 - **マニュアルを内蔵しました。** 右上のメニューの「マニュアル」を選ぶと、利用マニュアルをブラウザーで読めます。Web 画面と同じ言語で表示します。インターネット接続もログインも不要です。
 - **更新をいつでも確認できます。** 管理者は、更新情報の「更新の確認」ボタンで、その場で新しい版を確認できます。最後に確認した日時も表示します。
 - **更新の知らせ。** 1 日 1 回、新しい版が公開されているかを確認し、ログインした利用者に「更新あり」と表示するようになりました。管理者は、メニューの「更新情報」からこの更新内容を読め、「以後表示しない」を選べます。確認は「設定」の「更新の確認」で OFF にできます。
