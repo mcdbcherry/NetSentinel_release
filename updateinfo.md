@@ -1,6 +1,10 @@
 <!-- netsentinel-update: lang=en -->
 
-# NetSentinel 1.2612.2412
+# NetSentinel 1.2612.2420
+
+## Fixed in this version
+
+- The "Of which industrial" line of the traffic chart on the dashboard could show the names of industrial protocols that are not in use. It now shows only the industrial protocols that are actually used.
 
 ## What's new
 
@@ -43,7 +47,11 @@
 
 <!-- netsentinel-update: lang=ja -->
 
-# NetSentinel 1.2612.2412
+# NetSentinel 1.2612.2420
+
+## この版で直ったところ
+
+- ダッシュボードの通信量のグラフの「うち産業用」の行に、使っていない産業用プロトコルの名前が表示されることがありました。実際に使っている産業用プロトコルだけを表示するようにしました。
 
 ## 新しくなったところ
 
