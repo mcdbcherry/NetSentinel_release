@@ -1,6 +1,6 @@
 <!-- netsentinel-update: lang=en -->
 
-# NetSentinel 1.2612.2420
+# NetSentinel 1.2612.3123
 
 ## Fixed in this version
 
@@ -47,7 +47,7 @@
 
 <!-- netsentinel-update: lang=ja -->
 
-# NetSentinel 1.2612.2420
+# NetSentinel 1.2612.3123
 
 ## この版で直ったところ
 
